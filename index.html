@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>VPrivCal · Privacy reminder calibration</title>
+  <meta name="description" content="Try VPrivCal. Set your privacy reminders, explore six synthetic first-person scenes, and review your rules.">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header><div class="top">
+    <div class="wordmark"><img src="./icon.svg" width="34" height="34" alt="">VPrivCal<span>Interactive demo</span></div>
+    <div class="actions">
+      <button data-do="help" class="plain" aria-label="How it works"><span data-icon="info"></span><span class="wide">How it works</span></button>
+      <button data-do="restart" class="plain" aria-label="Start over"><span data-icon="reset"></span><span class="wide">Start over</span></button>
+    </div>
+  </div></header>
+  <noscript>This interactive demo needs JavaScript enabled.</noscript>
+  <nav aria-label="Calibration progress"><ol id="steps"></ol></nav>
+  <main id="view" tabindex="-1"></main>
+  <footer><span data-icon="lock"></span><span>Your choices stay in this tab. Refreshing clears them.</span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+</body>
+</html>
